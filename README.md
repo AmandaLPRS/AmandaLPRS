@@ -1,42 +1,38 @@
-# Olá! Eu sou Amanda 👋
+# Olá! Eu sou Amanda! 👋
 
-🎓 Tecnóloga em Ciência de Dados
+Sou formada em **Ciência de Dados** e tenho interesse em transformar dados em informações relevantes para apoiar a tomada de decisões. 📊🐍
 
-Sou formada em Ciência de Dados e tenho interesse em tecnologia, análise de dados e engenharia de dados.
+Estou desenvolvendo meus conhecimentos em análise de dados, programação e engenharia de dados.
 
-Estou em constante aprendizado, desenvolvendo habilidades técnicas e construindo projetos práticos para transformar dados em informações relevantes para a tomada de decisões.
+## Hard Skills
 
-## 🚀 Tecnologias e ferramentas
-
-- **Linguagens:** Python e SQL
+- **Linguagens de Programação:** Python e SQL
 - **Análise de Dados:** Pandas e NumPy
-- **Visualização de Dados:** Power BI
+- **Business Intelligence:** Power BI
 - **Banco de Dados:** MySQL
+- **Engenharia de Dados:** ETL e Pipelines de Dados
 - **Versionamento:** Git e GitHub
 
-## 📚 Atualmente estudando
+## Soft Skills
 
-- SQL para Análise de Dados
-- Python aplicado à Ciência de Dados
-- Power BI
-- Machine Learning
-- Engenharia de Dados
-- ETL e Pipelines de Dados
+- Pensamento analítico
+- Organização
+- Resolução de problemas
+- Aprendizado contínuo
+- Comunicação
 
-## 💻 Meus projetos
+## Projetos
 
-Aqui você encontrará projetos práticos desenvolvidos durante minha jornada de aprendizado:
+Aqui estão alguns dos meus projetos e estudos na área de dados:
 
 - Análise de Dados com SQL
 - Análise Exploratória com Python
 - Dashboards com Power BI
-- Projetos de Machine Learning
-- Processos de ETL
+- Machine Learning
+- Engenharia de Dados
 
-## 🎯 Objetivo profissional
+Fique à vontade para explorar meus repositórios e acompanhar minha evolução! 🚀
 
-Desenvolver minha carreira na área de Dados, aprofundando meus conhecimentos em análise, processamento e engenharia de dados.
+## Contato
 
-## 📫 Contato
-
-- GitHub: [@AmandaLPRS](https://github.com/AmandaLPRS)
+- GitHub: [AmandaLPRS](https://github.com/AmandaLPRS)
